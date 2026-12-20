@@ -2,3 +2,5 @@
 a.out
 *.out
 .vscode/
+bin/
+code/file_io/02_rockyou.txt
