@@ -43,5 +43,6 @@ int numbers[50] = {
     for (int i = 0; i < list_size; i++) {
         printf("%d\n",numbers[i]);
     }
+    
     return 0;
 }
